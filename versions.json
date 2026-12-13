@@ -16,9 +16,9 @@
     "                  run and check that both video and audio downloads still work.",
     "ffmpeg_last_built written by the workflow after each build."
   ],
-  "yt_dlp": "2026.12.06",
+  "yt_dlp": "2026.12.12",
   "deno": "v2.9.5",
   "ffmpeg": "latest",
   "ffmpeg_variant": "win64-gpl",
-  "ffmpeg_last_built": "N-129547-gf9808ae2ce-20261205"
+  "ffmpeg_last_built": "N-129927-g09108af8f4-20261212"
 }
